@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Poker - Lobby</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lobby-body">
+  <main class="lobby-shell">
+    <header class="brand">
+      <div class="brand-mark">♠</div>
+      <div><p class="eyebrow">PRIVATE TABLE · TWO PLAYER</p><h1>ONLINE <span>POKER</span></h1></div>
+    </header>
+    <p class="lead">A classic five-card draw experience.</p>
+    <section class="panel lobby-panel">
+      <label for="playerName">PLAYER NAME</label>
+      <input id="playerName" maxlength="16" value="Player" autocomplete="off">
+      <div class="lobby-actions">
+        <button class="gold-button" id="createPublic">公開ルームを作成</button>
+        <button class="outline-button" id="createPrivate">非公開ルームを作成</button>
+      </div>
+      <div class="join-row">
+        <input id="roomId" maxlength="4" placeholder="ルームID（4桁）" inputmode="numeric">
+        <button id="joinRoom" class="outline-button">参加</button>
+      </div>
+      <p id="lobbyMessage" class="message">サーバーに接続しています...</p>
+    </section>
+    <section class="panel">
+      <div class="section-heading"><h2>PUBLIC TABLES</h2><button id="refreshRooms" class="text-button">更新 ↻</button></div>
+      <div id="roomList" class="room-list"><p class="muted">ルーム一覧を取得しています...</p></div>
+    </section>
+    <footer>PLAY FOR FUN · NO REAL-MONEY GAMBLING</footer>
+  </main>
+  <script src="js/lobby.js"></script>
+</body>
+</html>
